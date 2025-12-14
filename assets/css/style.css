@@ -1,0 +1,761 @@
+/* ============================================
+   CUSTOM FONT
+   ============================================ */
+
+@font-face {
+    font-family: 'Edwardian Script ITC';
+    src: url('../font/Edwardian Script ITC Regular/Edwardian Script ITC Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* ============================================
+   GLOBAL RESET & BASE STYLES
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    line-height: 1.7;
+    color: #3d3d3d;
+    background-color: #f5f3f0;
+    overflow-x: hidden;
+}
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ============================================
+   CONTAINER & SECTION
+   ============================================ */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.section {
+    padding: 5rem 0;
+}
+
+/* ============================================
+   HERO / LANDING SECTION
+   ============================================ */
+
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background: url('../image/BACKGROUND/6190214546027384023.jpg') center/cover no-repeat; */
+    background: url('../image/PORTFOLIO/HEADER.jpg') center/cover no-repeat;
+    position: relative;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(245, 243, 240, 0.6);
+    backdrop-filter: blur(2px);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 4rem;
+    color: #6b5d50;
+    margin-bottom: 3rem;
+    letter-spacing: 0.05em;
+    font-weight: 700;
+    font-family: 'Edwardian Script ITC', cursive;
+    font-style: italic;
+}
+
+.hero-circle {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 2px solid #8b7355;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.7);
+    transition: all 0.4s ease;
+    position: relative;
+}
+
+.hero-circle:hover {
+    transform: scale(1.05);
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.circle-text {
+    font-size: 1rem;
+    color: #6b5d50;
+    letter-spacing: 0.1em;
+    text-transform: lowercase;
+}
+
+/* ============================================
+   GET TO KNOW ME SECTION
+   ============================================ */
+
+.get-to-know {
+    background-color: #f9f7f4;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-title {
+    font-size: 4.5rem;
+    color: #3d3d3d;
+    font-weight: 700;
+    font-family: 'Edwardian Script ITC', cursive;
+    font-style: italic;
+}
+
+.title-cursive {
+    font-family: 'Edwardian Script ITC', cursive;
+    font-style: italic;
+    font-size: 5rem;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 8px;
+    font-weight: 700;
+}
+
+.content-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.quick-facts {
+    background: #ebe7e1;
+    padding: 2rem;
+    border-radius: 4px;
+}
+
+.facts-title {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+    color: #6b5d50;
+}
+
+.facts-list {
+    list-style: none;
+}
+
+.facts-list li {
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.95rem;
+}
+
+.facts-list i {
+    color: #8b7355;
+    font-size: 1rem;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.profile-images {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.profile-img {
+    width: 180px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.about-text {
+    text-align: justify;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #4a4a4a;
+}
+
+.favorite-quote {
+    background: #e8e3db;
+    padding: 2rem;
+    border-radius: 4px;
+}
+
+.quote-title {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: #6b5d50;
+}
+
+.quote-text {
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #3d3d3d;
+    margin: 1.5rem 0;
+    line-height: 1.6;
+}
+
+.quote-text i {
+    color: #8b7355;
+    font-size: 0.9rem;
+}
+
+.quick-fact-box {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #c9c1b5;
+}
+
+.quick-fact-box h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: #6b5d50;
+}
+
+.quick-fact-box p {
+    font-size: 0.95rem;
+    color: #4a4a4a;
+}
+
+/* ============================================
+   THREE OPTIONS SECTION
+   ============================================ */
+
+.options-section {
+    background-color: #f5f3f0;
+}
+
+.section-heading {
+    text-align: center;
+    font-size: 4rem;
+    margin-bottom: 3rem;
+    color: #3d3d3d;
+    font-weight: 700;
+    font-family: 'Edwardian Script ITC', cursive;
+    font-style: italic;
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.option-card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.option-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.option-image {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+}
+
+.option-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.option-card:hover .option-image img {
+    transform: scale(1.08);
+}
+
+.option-content {
+    padding: 2rem;
+    text-align: center;
+}
+
+.option-title {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: #3d3d3d;
+    font-weight: 700;
+    font-family: 'Edwardian Script ITC', cursive;
+    font-style: italic;
+}
+
+.option-subtitle {
+    font-size: 0.95rem;
+    color: #8b7355;
+    letter-spacing: 0.05em;
+}
+
+/* ============================================
+   EXPERIENCE SECTION
+   ============================================ */
+
+.experience-section {
+    background-color: #faf9f7;
+}
+
+.experience-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.experience-image img {
+    border-radius: 4px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.section-label {
+    font-size: 3rem;
+    letter-spacing: 0.15em;
+    color: #8b7355;
+    margin-bottom: 1rem;
+    text-transform: none;
+    font-family: 'Edwardian Script ITC', cursive;
+    font-style: italic;
+    font-weight: 700;
+}
+
+.section-title-large {
+    font-size: 2rem;
+    line-height: 1.4;
+    color: #3d3d3d;
+    margin-bottom: 2rem;
+    font-weight: 300;
+}
+
+.section-title-large em {
+    font-style: italic;
+}
+
+.experience-description {
+    margin-bottom: 2rem;
+}
+
+.experience-description p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: #4a4a4a;
+    margin-bottom: 1rem;
+}
+
+.services-list {
+    margin: 2rem 0;
+}
+
+.services-list h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: #6b5d50;
+}
+
+.services-list ul {
+    list-style: none;
+}
+
+.services-list li {
+    margin-bottom: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+}
+
+.services-list i {
+    color: #8b7355;
+    font-size: 0.8rem;
+}
+
+.experience-details {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid #e0dbd3;
+}
+
+.experience-details h3 {
+    font-size: 1.2rem;
+    margin: 1.5rem 0 1rem 0;
+    color: #6b5d50;
+}
+
+.experience-details ul {
+    list-style: disc;
+    padding-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.experience-details li {
+    margin-bottom: 0.6rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.internship-header {
+    margin: 0.5rem 0 1rem 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* ============================================
+   VISUAL DIARY SECTION
+   ============================================ */
+
+.visual-diary-section {
+    background-color: #f5f3f0;
+}
+
+.section-title-center {
+    text-align: center;
+    font-size: 4.5rem;
+    margin-bottom: 3rem;
+    color: #3d3d3d;
+    font-weight: 700;
+    font-family: 'Edwardian Script ITC', cursive;
+    font-style: italic;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.gallery-item {
+    aspect-ratio: 1;
+    overflow: hidden;
+    border-radius: 4px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+/* ============================================
+   INTERESTS SECTION
+   ============================================ */
+
+.interests-section {
+    background-color: #faf9f7;
+}
+
+.interests-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.interests-content h2 {
+    font-size: 4.5rem;
+    margin-bottom: 2rem;
+    color: #3d3d3d;
+    font-weight: 700;
+    font-family: 'Edwardian Script ITC', cursive;
+    font-style: italic;
+}
+
+.interests-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.interest-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    font-size: 1.3rem;
+    color: #4a4a4a;
+    padding: 1rem 0;
+}
+
+.interest-item i {
+    font-size: 1.5rem;
+    color: #8b7355;
+    width: 30px;
+}
+
+.interests-image img {
+    border-radius: 4px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.interests-video {
+    width: 100%;
+    border-radius: 4px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1.5rem;
+}
+
+.interests-video:last-child {
+    margin-bottom: 0;
+}
+
+/* ============================================
+   PORTFOLIO PREVIEW SECTION
+   ============================================ */
+
+.portfolio-preview-section {
+    background-color: #f5f3f0;
+    text-align: center;
+}
+
+.portfolio-preview-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.preview-title {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+    color: #3d3d3d;
+    font-weight: 700;
+    font-family: 'Edwardian Script ITC', cursive;
+    font-style: italic;
+}
+
+.preview-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 1rem;
+    color: #8b7355;
+    margin-bottom: 2rem;
+    padding: 0.8rem 1.5rem;
+    border: 1px solid #8b7355;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.preview-link:hover {
+    background: #8b7355;
+    color: #fff;
+}
+
+.preview-image {
+    margin-top: 2rem;
+}
+
+.preview-image img {
+    border-radius: 4px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ============================================
+   GET IN TOUCH SECTION
+   ============================================ */
+
+.contact-section {
+    background-color: #ede9e4;
+}
+
+.contact-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-intro {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #4a4a4a;
+    margin-bottom: 1.5rem;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 1.1rem;
+    color: #3d3d3d;
+}
+
+.contact-item i {
+    font-size: 1.3rem;
+    color: #8b7355;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+
+.footer {
+    background-color: #6b5d50;
+    color: #f5f3f0;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.footer-content p {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.footer-course {
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media screen and (max-width: 1024px) {
+    .content-layout {
+        grid-template-columns: 1fr;
+    }
+    
+    .experience-layout {
+        grid-template-columns: 1fr;
+    }
+    
+    .interests-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .hero-circle {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .title-cursive {
+        font-size: 2.5rem;
+    }
+    
+    .options-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .profile-images {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .profile-img {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .container {
+        padding: 0 1rem;
+    }
+    
+    .section {
+        padding: 3rem 0;
+    }
+    
+    .hero-title {
+        font-size: 1.5rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .interest-item {
+        font-size: 1.1rem;
+    }
+}
